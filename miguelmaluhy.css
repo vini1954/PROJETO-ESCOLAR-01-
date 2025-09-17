@@ -1,0 +1,215 @@
+/* Estilos Gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(
+        to bottom, 
+        #7371c1 10%,  /* Primeira cor ocupa 33.3% da altura */
+        #0f0f8c 27%, /* Segunda cor começa no 33.3% e vai até 66.6% */
+        #08072a 63%  /* Terceira cor começa a partir de 66.6% */
+    );
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+header {
+    background: #ffffff; /* Fundo do cabeçalho com transparência */
+    padding: 10px 20px;
+    box-shadow: 0 4px 10px rgb(255, 255, 255);    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 1000;
+    flex-wrap: wrap;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #0d0d2c;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+nav {
+    margin-top: 80px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px; /* Espaço entre os itens */
+    justify-content: center; /* Centraliza os itens */
+    flex-wrap: wrap; /* Permite que os itens se movam para a segunda linha */
+}
+
+nav ul li {
+    display: inline-block; /* Exibe os itens como blocos dentro da lista */
+    margin-bottom: 30px; /* Adiciona espaço entre as linhas */
+}
+
+nav ul li a {
+    background-color: #0d0d2c;
+    color: #ffffff;
+    padding: 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #25337a;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+}
+
+nav ul li a:focus {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+
+/* Estilos da seção de Recados */
+.recados-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.recado {
+    width: 80%;
+    max-width: 500px;
+    height: 500px;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+.recado-imagem {
+    width: 100%;
+    height: auto;
+    display: none;
+}
+
+.recado-imagem:first-child {
+    display: block;
+}
+
+.futuristic-button {
+    background-color: #ffcc00;
+    color: #1e1e2e;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.futuristic-button:hover {
+    background-color: #ffaa00;
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Estilo para seções de equipe */
+.equipe-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.membro {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+.membro img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.nome {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.cargo {
+    font-size: 14px;
+    color: #ffcc00;
+}
+
+/* Área Restrita */
+#area-restrita {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: 50px auto;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+#area-restrita input {
+    width: 90%;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+.futuristic-button {
+    background-color: #ffcc00;
+    color: #1e1e2e;
+    padding: 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.futuristic-button:hover {
+    background-color: #ffaa00;
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
